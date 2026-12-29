@@ -22,13 +22,13 @@ Cheers
 
 Andrew
 ## Current build status: PASS
--  Mon May 5 19:46:47 2025 -0700 [9a84906](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=9a84906efecf30d51603d669712d448ee8a095d6): PASS
--  Tue May 6 23:17:09 2025 -0700 [53b369b](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=53b369b8ea24586ff7116c6e91553ff17e03e707): PASS
--  Wed Jun 18 06:18:32 2025 -0700 [a5753d0](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=a5753d029173d69b09f593da13575b19e17641ff): PASS
--  Mon Jul 7 07:09:18 2025 -0700 [a37b302](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=a37b30288380b7ca1e513611eb1c2a3ac5493cc5): PASS
--  Wed Aug 6 06:22:35 2025 -0700 [da06dc9](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=da06dc98d29740f1a6d12d3a932263e8f63f99dd): PASS
--  Sun Aug 10 13:14:34 2025 -0700 [2d744fb](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=2d744fbaa440c59572893c2b63f717c6e4662d5f): PASS
--  Tue Oct 21 19:20:31 2025 -0700 [c3ddf45](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=c3ddf45d9afaab85d3b7db0dc7bfd1aafb8fde50): PASS
--  Sun Oct 26 11:29:03 2025 -0700 [3b2513a](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=3b2513a1ba696f01d31edfa93f35c30b379cc70e): PASS
--  Mon Nov 10 18:21:52 2025 -0800 [d628b3b](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=d628b3bfe40338d4efff6b0ae50f250a0eb884c7): PASS
--  Mon Nov 10 18:26:34 2025 -0800 [542d7d8](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=542d7d86ecd2129dd5fe7e5b31ba307304f5b319): PASS
+-  Sun Dec 27 12:15:13 2026 -0800 [e19b59d](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=e19b59d14aa9ff4b5af816cdca092cc8fe9bcf16): PASS
+-  Sun Dec 27 13:22:54 2026 -0800 [404b2a5](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=404b2a539dcdeba07d9950cbd3332f033be6f533): PASS
+-  Sun Dec 27 13:37:42 2026 -0800 [58e5043](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=58e50433f2c1f3a6b8bee1fdb99b797e105ad994): PASS
+-  Sun Dec 27 18:23:24 2026 -0800 [aa76401](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=aa76401a0e43dd824e8d6367bf9b22ed4feed0d2): PASS
+-  Sun Dec 27 18:48:17 2026 -0800 [ebc220e](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=ebc220ed5961a74b755684a9591a8bb12578907e): PASS
+-  Sun Dec 27 18:58:47 2026 -0800 [167e8d2](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=167e8d2a7e2478d0b4e34373462f0636257aa92b): PASS
+-  Sun Dec 27 20:23:38 2026 -0800 [6c252eb](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=6c252eb9825d76f2e22f67cb29e44b8dcbed247e): PASS
+-  Mon Dec 28 16:24:11 2026 -0800 [d5e0d93](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=d5e0d93c4a3a4407981f18b3928c1fd2ec2f5f63): PASS
+-  Mon Dec 28 18:09:40 2026 -0800 [4023dac](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=4023dac3219de0df12d0be71f2c289fcf585c4a2): PASS
+-  Mon Dec 28 19:54:23 2026 -0800 [5f685ff](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=5f685ffb03655046de94447bb91356df14f610be): PASS
