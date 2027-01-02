@@ -404,3 +404,5 @@ of libcap builds so far.
 -  Fri Jan 1 06:09:12 2027 -0800 [83066f4](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=83066f4c4cc2a6ddfa29f9fbd6365688c4af4862): PASS
 -  Fri Jan 1 06:31:18 2027 -0800 [6cd15d9](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=6cd15d95635ae4b6d21d9224384a16b5f01d41f0): PASS
 -  Fri Jan 1 15:28:44 2027 -0800 [59a25fb](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=59a25fbac49f7888480896ccb5247ebb91dd4665): PASS
+-  Fri Jan 1 19:19:28 2027 -0800 [5acb6d6](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=5acb6d66b771fa5d6d392b25af81533f8884d92e): PASS
+-  Fri Jan 1 19:22:40 2027 -0800 [553482e](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=553482ebe6d18dd82bd0b001c8b36f46316d1cbc): PASS
